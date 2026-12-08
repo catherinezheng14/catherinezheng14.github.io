@@ -5,34 +5,56 @@
         <title>Catherine Zheng | Portfolio</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="main.css">
+        <link rel="icon" type="image/svg+xml" href="logo.svg">
     </head>
     <body>
         <header>
             <h1>About Me</h1>
-            <nav>
+        </header>
+        <nav>
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="projects.html">Projects</a></li>
                     <li><a href="about.html">About</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
-            </nav>
-        </header>
+        </nav>
         <main>
-            <div id="headshot">
-                <img>
+            <div id="top">
+                <div id="me">
+                    <img src="self/headshot-500.jpg" alt="A headshot of myself" width="500" height="500"
+                    srcset="self/headshot-500.jpg 1x, self/headshot-1000.jpg 2x">
+                    <p>Hi, I'm Catherine! I'm a freshman concentrating in Design, Marketing, and Media at New York University's Gallatin School of Individualized Study. I chose Gallatin because I loved how I could connect both my creative and analytical sides. I consider myself a self-starter who loves to tell a story with everything I do, which I've applied through building my individual curriculum at Gallatin. I chose to study design in 7th grade, when I thought I had OCD because I needed everything to be centered. I decided I would be the one to fix asymmetry in the future. My interests in marketing and media came later, when I became fascinated with the women's sports industry. I'm especially interested in the difference in media coverage and marketing efforts between men's and women's sports, and how it affects the public's view of each industry.</p>
+                    <p>As a freshman, I already have work experience as a graphic designer for NYU Athletics and assistant designer for The Call for Corporate Action, a magazine at NYU Stern. Through these jobs, I've gained experience collaborating on teams of designers, accepting and applying feedback, and meeting project deadlines. I am a very adaptable, hard-working, and empathetic member of any team I work on, and am eager to gain more experience in the form of internships.</p>
+                    <p>In my free time, I'm an avid watcher of women's sports and love anything WNBA or PWHL related. I also love to journal, dance, and reread my favorite books.</p>
+                    <p>In the future, I'd like to travel to many places and immerse myself in different cultures. I believe I was put on this earth to witness beautiful things, so I hope my future is filled with that; whether it be listening to live music that ends in the perfect harmony, watching lovingly crafted dance performances, or crying to movies, I hope I never lose my appreciation for art and beauty in the world.</p>
+                </div>
             </div>
-            <article id="about-me-paragraph">
-                <p>I'm a freshman at NYU Gallatin studying Design, Marketing, and Media. I'm interested in the way design changes how people view a products, brands, or even groups.</p>
-            </article>
-            <section id="bucket-list">
-                <h2>My Bucket List:</h2>
-                <li>Home</li>
+            <hr>
+            <section id="bottom">
+                <section id="bucket-list">
+                    <h2>My Bucket List:</h2>
+                    <ul id="checkboxes">
+                        <li>Eat food in Italy</li>
+                        <li>Build a tiny house into my vacation home</li>
+                        <li>Convert an RV</li>
+                        <li>Travel across the country in my RV</li>
+                        <li>Get a maltipoo named Piranesi, after my favorite book</li>
+                        <li>See the northern lights</li>
+                        <li>Sit courtside at a WNBA game</li>
+                        <li>Design a clothing/product line</li>
+                        <li>Write a fiction book</li>
+                        <li>Work in women's sports</li>
+                    </ul>
+                </section>
+                <div id="wnba-games">
+                    <h2 class="rating-a">My ratings of WNBA games I've gone to:</h2>
+                    <img id="wnba-photo" src="game-images/wnba1-300.jpg" alt="A photo of me at a WNBA game" width="300" height="400" srcset="game-images/wnba1-300.jpg 1x, game-images/wnba1-600.jpg 2x, game-images/wnba1-900.jpg 3x">
+                    <p class="rating-b">#1: New York Liberty vs. Golden State Valkyries | 8/27/26</p>
+                    <p class="rating-c">5 Stars! This was my very first WNBA game and I was sitting almost courtside, so obviously it was the best! We didn't win but it was still an amazing experience.</p>
+                    <button id="game-selection">Next ></button>
+                </div>
             </section>
-            <div id="wnba-games">
-                <h2>My ratings of WNBA games I've gone to:</h2>
-                <p>#1: New York Liberty vs. Golden State Valkyries | 8/27/26</p>
-            </div>
         </main>
         <footer>
             <p>&copy; 2026 Catherine Zheng</p>
