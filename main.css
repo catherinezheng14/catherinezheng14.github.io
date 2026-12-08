@@ -364,10 +364,6 @@ p {
     margin-right: 160px;
 }
 
-.grid img {
-    cursor: zoom-in;
-}
-
 .grid p {
     background-color: rgb(233, 239, 233);
     border-radius: 20px;
